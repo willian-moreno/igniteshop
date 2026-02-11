@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "@stitches/react": "^1.2.8",
-    "axios": "^1.11.0",
+    "axios": "^1.13.5",
     "keen-slider": "^6.8.6",
     "next": "15.4.3",
     "react": "19.1.0",
